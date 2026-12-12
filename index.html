@@ -115,31 +115,12 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:cen
 
 /* CASES */
 .cases{background:var(--white);}
-.cases-filtros{display:flex;gap:0.5rem;flex-wrap:wrap;margin:2rem 0;}
-.case-filtro{padding:0.35rem 1rem;border-radius:6px;border:1.5px solid var(--border);background:transparent;color:var(--muted);font-size:0.75rem;font-weight:600;cursor:pointer;transition:all 0.18s;font-family:inherit;}
-.case-filtro:hover{border-color:var(--gold);color:var(--gold);}
-.case-filtro.ativo{background:var(--steel);color:white;border-color:var(--steel);}
-.cases-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1.5rem;}
-.case-card{border-radius:14px;padding:1.8rem;display:flex;flex-direction:column;transition:all 0.25s;position:relative;overflow:hidden;}
-.case-Qualidade,.case-Quality,.case-Calidad{background:linear-gradient(140deg,#0a3d2e,#0d4a38);border:1px solid rgba(52,211,153,0.25);}
-.case-Processo,.case-Process,.case-Proceso{background:linear-gradient(140deg,#3d1a0a,#4a2010);border:1px solid rgba(251,146,60,0.25);}
-.case-Produtividade,.case-Productivity,.case-Productividad{background:linear-gradient(140deg,#0a1f3d,#0d2850);border:1px solid rgba(96,165,250,0.25);}
-.case-Seguranca{background:linear-gradient(140deg,#3d0a0a,#4a1010);border:1px solid rgba(252,165,165,0.25);}
-.cat-Qualidade,.cat-Quality,.cat-Calidad{background:rgba(52,211,153,0.2);color:#6ee7b7;border:1px solid rgba(52,211,153,0.3);}
-.cat-Processo,.cat-Process,.cat-Proceso{background:rgba(251,146,60,0.2);color:#fdba74;border:1px solid rgba(251,146,60,0.3);}
-.cat-Produtividade,.cat-Productivity,.cat-Productividad{background:rgba(96,165,250,0.2);color:#93c5fd;border:1px solid rgba(96,165,250,0.3);}
-.cat-Seguranca{background:rgba(252,165,165,0.2);color:#fca5a5;border:1px solid rgba(252,165,165,0.3);}
-.case-card:hover{transform:translateY(-5px);box-shadow:0 20px 48px rgba(0,0,0,0.2);}
-.case-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;}
-.case-cat{font-size:0.65rem;font-weight:700;padding:0.2rem 0.7rem;border-radius:4px;text-transform:uppercase;letter-spacing:0.5px;}
-.case-data{font-size:0.68rem;color:rgba(255,255,255,0.35);}
-.case-titulo{font-family:'Fraunces',serif;font-size:1.05rem;font-weight:700;color:white;margin-bottom:0.6rem;line-height:1.3;}
-.case-desc{font-size:0.8rem;line-height:1.65;color:rgba(255,255,255,0.55);flex:1;margin-bottom:0.8rem;}
-.case-resultado{background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.12);border-radius:8px;padding:0.7rem 1rem;margin-bottom:1rem;font-size:0.75rem;color:rgba(255,255,255,0.7);display:flex;align-items:center;gap:0.5rem;}
-.case-resultado strong{color:#4ade80;font-weight:700;}
-.case-link{display:inline-flex;align-items:center;gap:0.4rem;background:rgba(255,255,255,0.1);color:rgba(255,255,255,0.85);border:1px solid rgba(255,255,255,0.18);border-radius:6px;padding:0.5rem 1rem;font-size:0.75rem;font-weight:700;text-decoration:none;transition:all 0.2s;align-self:flex-start;}
+.cases-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.5rem;margin-top:2rem;}
+.case-card{background:linear-gradient(140deg,var(--steel),var(--steel-mid));border:1px solid rgba(200,151,58,0.28);border-radius:14px;padding:1.8rem;display:flex;flex-direction:column;justify-content:space-between;gap:1.2rem;transition:all 0.25s;position:relative;overflow:hidden;}
+.case-card:hover{transform:translateY(-5px);box-shadow:0 20px 48px rgba(28,43,32,0.2);border-color:rgba(200,151,58,0.55);}
+.case-titulo{font-family:'Fraunces',serif;font-size:1.1rem;font-weight:700;color:white;line-height:1.35;}
+.case-link{display:inline-flex;align-items:center;gap:0.45rem;background:rgba(255,255,255,0.1);color:rgba(255,255,255,0.9);border:1px solid rgba(255,255,255,0.18);border-radius:6px;padding:0.55rem 1.05rem;font-size:0.76rem;font-weight:700;text-decoration:none;transition:all 0.2s;align-self:flex-start;}
 .case-link:hover{background:var(--gold);color:var(--steel);border-color:var(--gold);}
-.cases-vazio{text-align:center;padding:3rem;color:var(--muted);grid-column:1/-1;}
 
 /* COMO TRABALHO */
 .como-trabalho{background:var(--steel);position:relative;overflow:hidden;}
@@ -217,7 +198,6 @@ footer{background:#0c1510;text-align:center;padding:1.5rem;font-size:0.72rem;col
 .clink-whatsapp{background:#25D366;color:#fff;}
 .clink-whatsapp:hover{background:#1ebe5d;transform:translateY(-2px);box-shadow:0 8px 24px rgba(37,211,102,0.3);}
 
-
 @keyframes fadeIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
 
 @media(max-width:1024px){.serv-grid{grid-template-columns:1fr 1fr;}.etapas,.etapas-row2{grid-template-columns:1fr 1fr;}.ben-grid{grid-template-columns:1fr 1fr;}}
@@ -265,7 +245,7 @@ footer{background:#0c1510;text-align:center;padding:1.5rem;font-size:0.72rem;col
     <p class="hero-tagline" data-i18n="hero_tagline">"Transformando problemas recorrentes em melhorias permanentes."</p>
     <div class="hero-stats">
       <div><div class="hstat-num">15+</div><div class="hstat-label" data-i18n="stat_exp">Anos de experiência</div></div>
-      <div><div class="hstat-num">5+</div><div class="hstat-label" data-i18n="stat_cases">Cases documentados</div></div>
+      <div><div class="hstat-num">6</div><div class="hstat-label" data-i18n="stat_cases">Cases documentados</div></div>
       <div><div class="hstat-num">PCM</div><div class="hstat-label" data-i18n="stat_pcm">Gestão & Indicadores</div></div>
     </div>
     <div class="hero-ctas">
@@ -422,8 +402,7 @@ footer{background:#0c1510;text-align:center;padding:1.5rem;font-size:0.72rem;col
 <section class="section cases" id="cases">
   <div class="section-eyebrow" data-i18n="cases_eyebrow">Resultados comprovados</div>
   <h2 class="section-title" data-i18n="cases_title">Cases reais com <em>resultados</em> documentados</h2>
-  <p class="section-sub" data-i18n="cases_sub">Cada caso registrado com situação inicial, intervenção realizada, causa raiz identificada e resultado obtido. Clique para ver o relatório completo com fotos.</p>
-  <div class="cases-filtros" id="filtros"></div>
+  <p class="section-sub" data-i18n="cases_sub">Acesse cada melhoria para ver a apresentação e o relatório completo.</p>
   <div class="cases-grid" id="cases-grid"></div>
 </section>
 
@@ -550,86 +529,85 @@ footer{background:#0c1510;text-align:center;padding:1.5rem;font-size:0.72rem;col
 
 <script>
 var CASES = [
-  {id:1,
-    pt:{titulo:"Conjunto de Escovas 01",categoria:"Qualidade",descricao:"Eixo motor desacoplado do conjunto de escovas causando falha na transmissão de movimento. Análise identificou 5 pontos críticos de falha simultâneos.",resultado:"Problema eliminado na raiz. Equipamento operando sem falhas após intervenção."},
-    en:{titulo:"Brush Assembly 01",categoria:"Quality",descricao:"Motor shaft decoupled from the brush assembly causing failure in motion transmission. Analysis identified 5 simultaneous critical failure points.",resultado:"Problem eliminated at the root. Equipment operating without failures after intervention."},
-    es:{titulo:"Conjunto de Escobillas 01",categoria:"Calidad",descricao:"Eje motor desacoplado del conjunto de escobillas causando falla en la transmisión de movimiento. El análisis identificó 5 puntos críticos de falla simultáneos.",resultado:"Problema eliminado en la raíz. Equipo operando sin fallas tras la intervención."},
-    data:"25/01/2026",link:"https://leafy-kashata-1adf57.netlify.app/"},
-  {id:2,
-    pt:{titulo:"Torre de Refrigeração",categoria:"Processo",descricao:"Distribuição irregular de água reduzia a eficiência do resfriamento, comprometendo a qualidade do processo produtivo. Causa raiz identificada nos pontos de saída obstruídos.",resultado:"Eficiência do resfriamento restabelecida. Processo produtivo normalizado."},
-    en:{titulo:"Cooling Tower",categoria:"Process",descricao:"Irregular water distribution reduced cooling efficiency, compromising the quality of the production process. Root cause identified in blocked outlet points.",resultado:"Cooling efficiency restored. Production process normalized."},
-    es:{titulo:"Torre de Refrigeración",categoria:"Proceso",descricao:"La distribución irregular de agua reducía la eficiencia del enfriamiento, comprometiendo la calidad del proceso productivo. Causa raíz identificada en los puntos de salida obstruidos.",resultado:"Eficiencia de enfriamiento restablecida. Proceso productivo normalizado."},
-    data:"07/01/2026",link:"https://tubulacaotorre.netlify.app]/"},
-  {id:3,
-    pt:{titulo:"Reforma Misturador 01",categoria:"Produtividade",descricao:"Misturador com desgaste crítico em múltiplos componentes: rolamentos, eixo helicoidal e resistências elétricas. Risco de parada total iminente.",resultado:"Confiabilidade operacional restabelecida. Redução de vibrações e aumento da vida útil dos componentes."},
-    en:{titulo:"Mixer 01 Overhaul",categoria:"Productivity",descricao:"Mixer with critical wear on multiple components: bearings, helical shaft, and electrical resistors. Risk of imminent total shutdown.",resultado:"Operational reliability restored. Vibration reduction and increased component lifespan."},
-    es:{titulo:"Reforma Mezclador 01",categoria:"Productividad",descricao:"Mezclador con desgaste crítico en múltiples componentes: rodamientos, eje helicoidal y resistencias eléctricas. Riesgo de parada total inminente.",resultado:"Confiabilidad operacional restablecida. Reducción de vibraciones y aumento de la vida útil de los componentes."},
-    data:"30/12/2025",link:"https://wctmanutencao-lab.github.io/Misturador-01"},
-  {id:4,
-    pt:{titulo:"Bomba de Circulação — Falha Crônica",categoria:"Processo",descricao:"Bomba travava de forma recorrente causando paradas gerais da fábrica. O problema era tratado de forma reativa há meses sem investigação da causa real.",resultado:"Causa raiz identificada e eliminada. Paradas recorrentes cessaram após intervenção definitiva."},
-    en:{titulo:"Circulation Pump — Chronic Failure",categoria:"Process",descricao:"Pump jammed recurrently causing general factory shutdowns. The problem had been treated reactively for months without investigating the real cause.",resultado:"Root cause identified and eliminated. Recurring stoppages ceased after definitive intervention."},
-    es:{titulo:"Bomba de Circulación — Falla Crónica",categoria:"Proceso",descricao:"La bomba se trababa de forma recurrente causando paradas generales de la fábrica. El problema era tratado de forma reactiva durante meses sin investigar la causa real.",resultado:"Causa raíz identificada y eliminada. Las paradas recurrentes cesaron tras la intervención definitiva."},
-    data:"02/11/2025",link:"https://remarkable-florentine-9a2610.netlify.app/"},
-  {id:5,
-    pt:{titulo:"Adaptação Peneira SAGEC",categoria:"Produtividade",descricao:"Peneira original incapaz de processar material de varrição contaminado com pedras, madeira, borracha e metal. Material virgem era desperdiçado junto com os contaminantes.",resultado:"Sistema duplo de telas permite separação eficaz. Material limpo direto no moinho. Custo de implementação: R$600."},
-    en:{titulo:"SAGEC Screen Adaptation",categoria:"Productivity",descricao:"Original screen unable to process sweeping material contaminated with stones, wood, rubber, and metal. Virgin material was wasted along with contaminants.",resultado:"Dual screen system allows effective separation. Clean material goes directly to the mill. Implementation cost: R$600."},
-    es:{titulo:"Adaptación Tamiz SAGEC",categoria:"Productividad",descricao:"Tamiz original incapaz de procesar material de barrido contaminado con piedras, madera, goma y metal. El material virgen se desperdiciaba junto con los contaminantes.",resultado:"Sistema doble de mallas permite separación eficaz. Material limpio directo al molino. Costo de implementación: R$600."},
-    data:"02/04/2026",link:"https://wctmanutencao-lab.github.io/relatorio-peneira.html"}
+  {
+    id: 1,
+    titulo: {
+      pt: "Tubulação da Torre de Refrigeração",
+      en: "Cooling Tower Piping",
+      es: "Tubería de la Torre de Refrigeración"
+    },
+    link: "https://tubulacaotorre.netlify.app"
+  },
+  {
+    id: 2,
+    titulo: {
+      pt: "Compressor 250 L",
+      en: "250 L Compressor",
+      es: "Compresor 250 L"
+    },
+    link: "https://compressor250l.netlify.app"
+  },
+  {
+    id: 3,
+    titulo: {
+      pt: "Oficina de Manutenção",
+      en: "Maintenance Workshop",
+      es: "Taller de Mantenimiento"
+    },
+    link: "https://oficinamanutencao.netlify.app"
+  },
+  {
+    id: 4,
+    titulo: {
+      pt: "Peneira",
+      en: "Screen / Sieve",
+      es: "Tamiz / Zaranda"
+    },
+    link: "https://peneira.netlify.app"
+  },
+  {
+    id: 5,
+    titulo: {
+      pt: "Reforma Misturador 01",
+      en: "Mixer 01 Overhaul",
+      es: "Reforma Mezclador 01"
+    },
+    link: "https://reformamisturador01.netlify.app"
+  },
+  {
+    id: 6,
+    titulo: {
+      pt: "Bomba de Refrigeração",
+      en: "Cooling Pump",
+      es: "Bomba de Refrigeración"
+    },
+    link: "https://bombarefrigeracao.netlify.app"
+  }
 ];
 
-// Labels de UI dos cases por idioma
 var CASES_UI = {
-  pt:{ todos:"Todos os cases", resultado:"Resultado:", verRelatorio:"Ver relatório completo", vazio:"Nenhum case nesta categoria." },
-  en:{ todos:"All cases", resultado:"Result:", verRelatorio:"View full report", vazio:"No cases in this category." },
-  es:{ todos:"Todos los casos", resultado:"Resultado:", verRelatorio:"Ver informe completo", vazio:"Ningún caso en esta categoría." }
+  pt: { abrir: "Abrir melhoria" },
+  en: { abrir: "Open case" },
+  es: { abrir: "Abrir mejora" }
 };
 
 var currentLang = 'pt';
-var catAtiva = 'Todos';
-function getCat(c){return c.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s/g,'');}
 
-function renderCases(){
+function renderCases() {
   var lang = currentLang;
   var ui = CASES_UI[lang] || CASES_UI['pt'];
-  // Categorias no idioma atual
-  var cats = [ui.todos];
-  CASES.forEach(function(m){
-    var cat = (m[lang]||m['pt']).categoria;
-    if(cats.indexOf(cat)===-1) cats.push(cat);
-  });
-  var f = document.getElementById('filtros');
-  f.innerHTML = '';
-  cats.forEach(function(cat){
-    var b = document.createElement('button');
-    b.className = 'case-filtro'+(cat===catAtiva?' ativo':'');
-    b.textContent = cat;
-    b.onclick = function(){catAtiva=cat;renderCases();};
-    f.appendChild(b);
-  });
-  // Filtrar
-  var lista;
-  if(catAtiva===ui.todos || catAtiva==='Todos'){
-    lista = CASES;
-  } else {
-    lista = CASES.filter(function(m){ return (m[lang]||m['pt']).categoria===catAtiva; });
-  }
   var g = document.getElementById('cases-grid');
-  if(!lista.length){g.innerHTML='<div class="cases-vazio">'+ui.vazio+'</div>';return;}
   g.innerHTML = '';
-  lista.forEach(function(m,i){
-    var d = m[lang] || m['pt'];
-    var cat = getCat(d.categoria);
+  CASES.forEach(function(item, i) {
+    var titleText = (item.titulo && (item.titulo[lang] || item.titulo.pt)) || '';
     var c = document.createElement('div');
-    c.className = 'case-card case-'+cat;
-    c.style.cssText = 'animation:fadeIn 0.4s '+(i*0.08)+'s ease both;opacity:0';
+    c.className = 'case-card';
+    c.style.cssText = 'animation:fadeIn 0.4s ' + (i * 0.08) + 's ease both;opacity:0';
     c.innerHTML =
-      '<div class="case-top"><span class="case-cat cat-'+cat+'">'+d.categoria+'</span><span class="case-data">'+m.data+'</span></div>'+
-      '<div class="case-titulo">'+d.titulo+'</div>'+
-      '<div class="case-desc">'+d.descricao+'</div>'+
-      '<div class="case-resultado">✅ <strong>'+ui.resultado+'</strong> '+d.resultado+'</div>'+
-      '<a class="case-link" href="'+m.link+'" target="_blank">'+
-        '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>'+
-        ui.verRelatorio+
+      '<div class="case-titulo">' + titleText + '</div>' +
+      '<a class="case-link" href="' + item.link + '" target="_blank" rel="noopener noreferrer">' +
+        '<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>' +
+        ui.abrir +
       '</a>';
     g.appendChild(c);
   });
@@ -686,7 +664,7 @@ var TRANSLATIONS = {
     serv6_title:"Gestão de Melhoria Contínua", serv6_desc:"Estruturação do sistema de registro, análise e acompanhamento de melhorias. Transformo o conhecimento técnico da sua equipe em processos documentados, padronizados e replicáveis.", serv6_tag1:"Melhoria Contínua", serv6_tag3:"Padronização",
     // CASES
     cases_eyebrow:"Resultados comprovados", cases_title:"Cases reais com <em>resultados</em> documentados",
-    cases_sub:"Cada caso registrado com situação inicial, intervenção realizada, causa raiz identificada e resultado obtido. Clique para ver o relatório completo com fotos.",
+    cases_sub:"Acesse cada melhoria para ver a apresentação e o relatório completo.",
     // COMO TRABALHO
     como_eyebrow:"Processo de trabalho", como_title:"Como <em>trabalho</em>",
     como_sub:"Um processo estruturado e transparente. Do primeiro contato até o resultado documentado — sem achismo, sem improviso.",
@@ -763,7 +741,7 @@ var TRANSLATIONS = {
     serv5_title:"Operational Reliability", serv5_desc:"Implementation of reliability methodology to ensure maximum availability of critical equipment. Proactive management with real-time indicators and data-driven decision making.", serv5_tag1:"Reliability", serv5_tag2:"Availability",
     serv6_title:"Continuous Improvement Management", serv6_desc:"Structuring the system for recording, analyzing, and tracking improvements. I transform your team's technical knowledge into documented, standardized, and replicable processes.", serv6_tag1:"Continuous Improvement", serv6_tag3:"Standardization",
     cases_eyebrow:"Proven results", cases_title:"Real cases with documented <em>results</em>",
-    cases_sub:"Each case recorded with initial situation, intervention performed, root cause identified, and result obtained. Click to see the full report with photos.",
+    cases_sub:"Open each improvement to view the presentation and full report.",
     como_eyebrow:"Work process", como_title:"How I <em>work</em>",
     como_sub:"A structured and transparent process. From the first contact to the documented result — no guesswork, no improvisation.",
     etapa1_title:"Asset Survey", etapa1_desc:"Complete mapping of equipment, criticality, available history, and current maintenance situation.",
@@ -836,7 +814,7 @@ var TRANSLATIONS = {
     serv5_title:"Confiabilidad Operacional", serv5_desc:"Implantación de metodología de confiabilidad para garantizar la máxima disponibilidad de los equipos críticos. Gestión proactiva con indicadores en tiempo real y toma de decisiones basada en datos.", serv5_tag1:"Confiabilidad", serv5_tag2:"Disponibilidad",
     serv6_title:"Gestión de Mejora Continua", serv6_desc:"Estructuración del sistema de registro, análisis y seguimiento de mejoras. Transformo el conocimiento técnico de tu equipo en procesos documentados, estandarizados y replicables.", serv6_tag1:"Mejora Continua", serv6_tag3:"Estandarización",
     cases_eyebrow:"Resultados comprobados", cases_title:"Casos reales con <em>resultados</em> documentados",
-    cases_sub:"Cada caso registrado con situación inicial, intervención realizada, causa raíz identificada y resultado obtenido. Haz clic para ver el informe completo con fotos.",
+    cases_sub:"Abre cada mejora para ver la presentación y el informe completo.",
     como_eyebrow:"Proceso de trabajo", como_title:"Cómo <em>trabajo</em>",
     como_sub:"Un proceso estructurado y transparente. Desde el primer contacto hasta el resultado documentado — sin suposiciones, sin improvisación.",
     etapa1_title:"Relevamiento de Activos", etapa1_desc:"Mapeo completo de equipos, criticidad, historial disponible y situación actual del mantenimiento.",
@@ -854,7 +832,7 @@ var TRANSLATIONS = {
     sis_link:"Conocer el sistema →", sis_kpi_title:"Indicadores monitoreados",
     kpi1:"Tiempo medio entre fallas", kpi2:"Tiempo medio de reparación", kpi3:"Eficiencia global del equipo", kpi4:"Disponibilidad operacional",
     form_eyebrow:"Formación & Calificación", form_title:"Base técnica <em>sólida</em>",
-    form_col1:"Formación Técnica", form_col2:"Experiencia Comprobada",
+    form_col1:"Formação Técnica", form_col2:"Experiencia Comprobada",
     form1_titulo:"Técnico en Mecánica Industrial", form1_inst:"Formación técnica profesionalizante",
     form2_titulo:"Técnico en Automatización Industrial", form2_inst:"Formación técnica profesionalizante",
     form3_titulo:"Tecnólogo en Gestión de la Producción Industrial", form3_inst:"Educación Superior Tecnológica",
@@ -874,23 +852,15 @@ var TRANSLATIONS = {
 function setLang(lang) {
   var t = TRANSLATIONS[lang] || TRANSLATIONS['pt'];
   currentLang = lang;
-  // Resetar filtro de categoria ao trocar idioma
-  var ui = CASES_UI[lang] || CASES_UI['pt'];
-  catAtiva = ui.todos;
-  // Update all data-i18n elements
   document.querySelectorAll('[data-i18n]').forEach(function(el) {
     var key = el.getAttribute('data-i18n');
     if (t[key] !== undefined) {
       el.innerHTML = t[key];
     }
   });
-  // Re-render cases with new language
   renderCases();
-  // Update page title
   if (t.page_title) document.title = t.page_title;
-  // Update html lang attr
   document.documentElement.lang = lang;
-  // Update active flag button
   document.querySelectorAll('.lang-btn').forEach(function(btn) {
     btn.classList.remove('active');
     if (btn.getAttribute('data-lang') === lang) {
